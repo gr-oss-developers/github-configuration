@@ -24,4 +24,15 @@ rulesets:
       ref_name:
         include:
           - ~DEFAULT_BRANCH
+  - name: OSPO default branch
+    target: branch
+    enforcement: active
+    conditions:
+      ref_name:
+        include:
+          - ~DEFAULT_BRANCH
+    rules:
+      deletion: true
+      non_fast_forward: true
+      required_signatures: true
 vulnerability_alerts_enabled: true
