@@ -9,3 +9,14 @@ delete_branch_on_merge: false
 vulnerability_alerts_enabled: true
 custom_properties:
   oss_lifecycle: contributing
+rulesets:
+  - name: OSPO default branch
+    target: branch
+    enforcement: active
+    conditions:
+      ref_name:
+        include:
+          - ~DEFAULT_BRANCH
+    rules:
+      deletion: true
+      non_fast_forward: true
