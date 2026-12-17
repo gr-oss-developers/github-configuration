@@ -10,10 +10,10 @@ on:
 jobs:
   promote:
     if: github.event.pull_request.merged == true
-    uses: G-Research/github-terraformer/.github/workflows/promote-imported-configs.yaml@229a5c89f91a8ff8dc1d6805de1021a4a8e0ccee # v0.5.0
+    uses: G-Research/github-terraformer/.github/workflows/promote-imported-configs.yaml@a8be719739151ca9b8b4cced2193e2681ce5496a # v0.5.1
     with:
       commit_sha: ${{ github.event.pull_request.merge_commit_sha }}
-      gcss_ref: 229a5c89f91a8ff8dc1d6805de1021a4a8e0ccee # v0.5.0
+      gcss_ref: a8be719739151ca9b8b4cced2193e2681ce5496a # v0.5.1
       pr_number: ${{ github.event.pull_request.number }}
       tfc_org: "GR-OSS"
     secrets:
